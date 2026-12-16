@@ -1,0 +1,121 @@
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/fraunces-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: optional;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/fraunces-400i.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: optional;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("fonts/instrument-serif-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: optional;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("fonts/barlow-condensed-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: optional;
+}
+
+:root { color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #f7f4ef;
+  color: #1c1915;
+  font-family: "Segoe UI", "Avenir Next", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid #1c1915; outline-offset: 3px; }
+.skip {
+  position: absolute; left: 0.75rem; top: 0.75rem; transform: translateY(-160%);
+  background: #1c1915; color: #f7f4ef; padding: 0.65rem 0.9rem; z-index: 5; text-decoration: none;
+}
+.skip:focus { transform: none; }
+.wrap { width: min(980px, calc(100% - 2rem)); margin-inline: auto; }
+.intro { padding: 1.4rem 0 0.6rem; }
+.kicker {
+  margin: 0 0 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.78rem;
+}
+h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.8rem;
+}
+.lede { max-width: 38rem; margin: 0; }
+.toprow { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1rem; align-items: end; }
+.brand { margin: 0; font-size: 0.95rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.langs { display: flex; gap: 0.3rem; }
+.langs button {
+  min-width: 44px; min-height: 44px; border: 1px solid #1c1915; background: transparent;
+  font: inherit; cursor: pointer;
+}
+.langs button[aria-pressed="true"] { background: #1c1915; color: #f7f4ef; }
+.demo { margin: 1rem 0 0; font-size: 0.85rem; }
+
+.study {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 0;
+  padding: 2.5rem 1.25rem 2.7rem;
+  text-decoration: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+.study:focus-visible { outline-offset: -4px; }
+.study small { letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.78rem; }
+.study strong {
+  display: block;
+  margin: 0.35rem 0;
+  font-weight: 400;
+  font-size: clamp(3rem, 8vw, 6.2rem);
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+}
+.study em { font-style: normal; display: block; max-width: 26rem; font-size: 1.1rem; }
+.study .go { margin-top: 1rem; text-decoration: underline; text-underline-offset: 0.18em; }
+.cafe { background: #efe4d4; color: #1c1915; box-shadow: inset 0 7px 0 #1b3f3a; }
+.cafe strong { font-family: "Fraunces", Georgia, serif; font-style: italic; }
+.salon { background: #f4ece7; color: #221f1c; box-shadow: inset 0 7px 0 #7d3d45; }
+.salon strong { font-family: "Instrument Serif", Georgia, serif; }
+.barber { background: #12110f; color: #f0e6d4; border-top-color: transparent; box-shadow: inset 0 7px 0 #c6a15a; }
+.barber strong {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-style: normal;
+}
+.barber:focus-visible { outline-color: #e7b08a; }
+
+footer { padding: 1.4rem 0 2rem; font-size: 0.98rem; }
+footer a { color: #1c1915; }
+.links { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; padding: 0; margin: 0.6rem 0 0; list-style: none; }
+
+.credits { padding-bottom: 2rem; }
+.credits h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.4rem 0.55rem 0; border-top: 1px solid #ddd4c8; }
+th { font-weight: 600; }
+caption { text-align: left; font-weight: 600; padding: 1rem 0 0.4rem; }
+
+@media (min-width: 800px) {
+  .study { padding: 4.4rem 7vw 4.8rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
