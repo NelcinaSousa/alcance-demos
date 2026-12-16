@@ -14,6 +14,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../css/pedidos.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -241,6 +242,62 @@
           </a>
         </div>
       </div>
+      <div class="wrap pedido-sec" id="pedido">
+        <h3 data-en="Or send a booking request here.">Ou envie aqui um pedido de marcação.</h3>
+        <form class="pedido" data-pedido="marcacoes" data-negocio="cabeleireiro" novalidate>
+          <div class="pedido-hp" aria-hidden="true">
+            <label for="m-empresa">Não preencher este campo</label>
+            <input id="m-empresa" name="empresa_web" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="pedido-grid">
+            <div class="pedido-field">
+              <label for="m-nome" data-en="Name">Nome</label>
+              <input id="m-nome" name="nome" type="text" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="pedido-field">
+              <label for="m-telefone" data-en="Phone">Telefone</label>
+              <input id="m-telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" required>
+            </div>
+            <div class="pedido-field pedido-wide">
+              <label for="m-servico" data-en="Service">Serviço</label>
+              <select id="m-servico" name="servico" required>
+              <option value="" data-en="Choose a service">Escolha um serviço</option>
+              <option value="Corte e brushing" data-en="Cut and blow-dry">Corte e brushing</option>
+              <option value="Corte homem" data-en="Men’s cut">Corte homem</option>
+              <option value="Franja" data-en="Fringe">Franja</option>
+              <option value="Brushing" data-en="Blow-dry">Brushing</option>
+              <option value="Cor de raiz" data-en="Root colour">Cor de raiz</option>
+              <option value="Coloração completa" data-en="Full colour">Coloração completa</option>
+              <option value="Madeixas ou balayage" data-en="Highlights or balayage">Madeixas ou balayage</option>
+              <option value="Tratamento de brilho" data-en="Shine treatment">Tratamento de brilho</option>
+              <option value="Penteado de ocasião" data-en="Occasion style">Penteado de ocasião</option>
+              <option value="Penteado de noiva" data-en="Bridal style">Penteado de noiva</option>
+              </select>
+            </div>
+            <div class="pedido-field">
+              <label for="m-data" data-en="Date">Data</label>
+              <input id="m-data" name="data" type="date" required>
+            </div>
+            <div class="pedido-field">
+              <label for="m-hora" data-en="Time">Hora</label>
+              <input id="m-hora" name="hora" type="time" required>
+            </div>
+            <div class="pedido-field pedido-wide">
+              <label for="m-obs"><span data-en="Notes">Observações</span> <span class="opt" data-en="(optional)">(opcional)</span></label>
+              <textarea id="m-obs" name="observacoes" rows="3" maxlength="1000"></textarea>
+            </div>
+          </div>
+          <div class="pedido-actions">
+            <button type="submit"><span data-label data-en="Request an appointment">Pedir marcação</span></button>
+            <p class="pedido-status" role="status" aria-live="polite"></p>
+          </div>
+          <div class="pedido-notes">
+            <p data-en="Demonstration site: your request is only stored as an example, and nobody will contact you.">Site de demonstração: o pedido fica apenas guardado como exemplo e ninguém o vai contactar.</p>
+            <p data-en="Privacy: only enter made-up or test details. The name and phone number you type are stored solely to show how the form works.">Privacidade: indique apenas dados fictícios ou de teste. O nome e o telefone que escrever ficam guardados só para mostrar como o formulário funciona.</p>
+          </div>
+          <noscript><p class="pedido-notes" data-en="This form needs JavaScript to send the request.">Este formulário precisa de JavaScript para enviar o pedido.</p></noscript>
+        </form>
+      </div>
     </section>
   </main>
 
@@ -267,5 +324,6 @@
     <p class="lb-cap"></p>
   </dialog>
   <script src="../js/i18n.js"></script>
+  <script src="../js/pedidos.js" defer></script>
 </body>
 </html>

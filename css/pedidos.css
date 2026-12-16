@@ -1,0 +1,50 @@
+/* Estilos dos formulários de pedido (reserva / marcação).
+   Cada site define as cores em --f-* no fim do seu styles.css. */
+.pedido-sec { border-top: 1px solid var(--f-line, currentColor); }
+.pedido { max-width: 46rem; }
+.pedido-grid { display: grid; gap: 1rem 1.2rem; }
+.pedido-field { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+.pedido-field label { font-weight: 500; }
+.pedido-field .opt { font-weight: 400; color: var(--f-muted, inherit); font-size: 0.9em; }
+.pedido-field input,
+.pedido-field select,
+.pedido-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.75rem;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--f-field-ink, inherit);
+  background: var(--f-field, #fff);
+  border: 1px solid var(--f-line, #999);
+  border-radius: 0;
+  box-sizing: border-box;
+}
+.pedido-field textarea { min-height: 6.5rem; resize: vertical; }
+.pedido-field input:user-invalid,
+.pedido-field select:user-invalid { border-color: var(--f-err, #a33); border-width: 2px; }
+.pedido-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+.pedido-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.2rem; margin-top: 1.2rem; }
+.pedido button[type="submit"] {
+  min-height: 48px;
+  padding: 0.6rem 1.3rem;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid var(--f-btn, #222);
+  background: var(--f-btn, #222);
+  color: var(--f-btn-ink, #fff);
+}
+.pedido button[type="submit"]:hover:not(:disabled) { background: var(--f-btn-hover, var(--f-btn, #222)); }
+.pedido button[type="submit"]:disabled { opacity: 0.65; cursor: progress; }
+.pedido-status { margin: 0; font-weight: 500; flex: 1 1 16rem; }
+.pedido-status:empty { display: none; }
+.pedido-status.is-ok { color: var(--f-ok, inherit); }
+.pedido-status.is-err { color: var(--f-err, inherit); }
+.pedido-notes { margin-top: 1rem; font-size: 0.92rem; color: var(--f-muted, inherit); }
+.pedido-notes p { margin: 0 0 0.35rem; }
+.pedido-alt { margin-top: 1.4rem; }
+@media (min-width: 640px) {
+  .pedido-grid { grid-template-columns: 1fr 1fr; }
+  .pedido-wide { grid-column: 1 / -1; }
+}

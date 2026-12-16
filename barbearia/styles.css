@@ -259,3 +259,18 @@ section { padding: 2.8rem 0; }
   section { padding: 4rem 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Formulário de pedido de marcação */
+:root {
+  --f-line: rgba(198, 161, 90, 0.6);
+  --f-field: var(--night-2);
+  --f-field-ink: var(--cream);
+  --f-muted: var(--cream-dim);
+  --f-btn: var(--brass);
+  --f-btn-hover: #d8b671;
+  --f-btn-ink: var(--night);
+  --f-ok: var(--brass);
+  --f-err: #f0a08c;
+}
+.pedido button[type="submit"] { font-family: var(--cond); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; }
+.pedido-field input, .pedido-field select, .pedido-field textarea { color-scheme: dark; }

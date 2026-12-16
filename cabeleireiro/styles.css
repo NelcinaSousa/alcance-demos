@@ -248,3 +248,17 @@ dialog::backdrop { background: rgba(34, 31, 28, 0.78); }
   section { padding: 4.8rem 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Formulário de pedido de marcação */
+:root {
+  --f-line: #c9bfb2;
+  --f-field: #fffdfb;
+  --f-field-ink: var(--ink);
+  --f-muted: var(--muted);
+  --f-btn: var(--ink);
+  --f-btn-hover: var(--rose);
+  --f-btn-ink: var(--ivory);
+  --f-ok: var(--rose);
+  --f-err: #8f2d1f;
+}
+#marcar .pedido-sec { border-top: 0; margin-top: 2rem; }

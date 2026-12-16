@@ -14,6 +14,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../css/pedidos.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,6 +62,7 @@
           <li><a href="#gelado" data-en="Gelato">Gelado</a></li>
           <li><a href="#galeria" data-en="Gallery">Galeria</a></li>
           <li><a href="#visita" data-en="Visit">Visita</a></li>
+          <li><a href="#reserva" data-en="Book">Reservar</a></li>
         </ul>
         <div class="langs" role="group" aria-label="Idioma" data-en-aria="Language">
           <button type="button" data-set-lang="pt" aria-pressed="true" aria-label="PT, português" data-en-aria="PT, Portuguese">PT</button>
@@ -270,6 +272,55 @@
         </a>
       </div>
     </section>
+
+    <section id="reserva" class="pedido-sec" aria-labelledby="reserva-title">
+      <div class="wrap">
+        <p class="eyebrow" data-en="Book a table">Reservar</p>
+        <h2 id="reserva-title" data-en="Ask for a table.">Pedir reserva.</h2>
+        <p data-en="Choose the day, the time and how many people. In a real café, the request would reach the counter.">Escolha o dia, a hora e o número de pessoas. Num café real, o pedido chegaria ao balcão.</p>
+        <form class="pedido" data-pedido="reservas" novalidate>
+          <div class="pedido-hp" aria-hidden="true">
+            <label for="r-empresa">Não preencher este campo</label>
+            <input id="r-empresa" name="empresa_web" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="pedido-grid">
+            <div class="pedido-field">
+              <label for="r-nome" data-en="Name">Nome</label>
+              <input id="r-nome" name="nome" type="text" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="pedido-field">
+              <label for="r-telefone" data-en="Phone">Telefone</label>
+              <input id="r-telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" required>
+            </div>
+            <div class="pedido-field">
+              <label for="r-data" data-en="Date">Data</label>
+              <input id="r-data" name="data" type="date" required>
+            </div>
+            <div class="pedido-field">
+              <label for="r-hora" data-en="Time">Hora</label>
+              <input id="r-hora" name="hora" type="time" required>
+            </div>
+            <div class="pedido-field">
+              <label for="r-pessoas" data-en="Number of people">Número de pessoas</label>
+              <input id="r-pessoas" name="pessoas" type="number" min="1" max="20" step="1" inputmode="numeric" value="2" required>
+            </div>
+            <div class="pedido-field pedido-wide">
+              <label for="r-obs"><span data-en="Notes">Observações</span> <span class="opt" data-en="(optional)">(opcional)</span></label>
+              <textarea id="r-obs" name="observacoes" rows="3" maxlength="1000"></textarea>
+            </div>
+          </div>
+          <div class="pedido-actions">
+            <button type="submit"><span data-label data-en="Request a table">Pedir reserva</span></button>
+            <p class="pedido-status" role="status" aria-live="polite"></p>
+          </div>
+          <div class="pedido-notes">
+            <p data-en="Demonstration site: your request is only stored as an example, and nobody will contact you.">Site de demonstração: o pedido fica apenas guardado como exemplo e ninguém o vai contactar.</p>
+            <p data-en="Privacy: only enter made-up or test details. The name and phone number you type are stored solely to show how the form works.">Privacidade: indique apenas dados fictícios ou de teste. O nome e o telefone que escrever ficam guardados só para mostrar como o formulário funciona.</p>
+          </div>
+          <noscript><p class="pedido-notes" data-en="This form needs JavaScript to send the request.">Este formulário precisa de JavaScript para enviar o pedido.</p></noscript>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -295,5 +346,6 @@
     <p class="lb-cap"></p>
   </dialog>
   <script src="../js/i18n.js"></script>
+  <script src="../js/pedidos.js" defer></script>
 </body>
 </html>
