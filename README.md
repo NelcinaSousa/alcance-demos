@@ -1,14 +1,16 @@
 # Alcance Digital — estudos de site, VRSA
 
-Três sites estáticos de demonstração para negócios **fictícios** em Vila Real de Santo António. Não são estabelecimentos reais. Telefone, correio e morada são falsos.
+Cinco sites estáticos de demonstração para negócios **fictícios** em Vila Real de Santo António. Não são estabelecimentos reais. Telefone, correio e morada são falsos.
 
 | Pasta | Negócio fictício | Ofício |
 | --- | --- | --- |
 | `cafe/` | Clara do Cais | Café, pastelaria e gelado na ribeira |
 | `cabeleireiro/` | Atelier Linho | Cabeleireiro, sala clara |
 | `barbearia/` | Barbearia Calafate | Barbearia, sala escura |
+| `casa-tres-janelas/` | Casa Três Janelas | Alojamento local, reserva direta |
+| `mercearia/` | Mercearia do Guadiana | Mercearia fina, produtos do Algarve e do Alentejo |
 
-A página inicial está em `index.html`. Os créditos das fotografias (Unsplash) estão em `credits.html`.
+A página inicial está em `index.html`. Os créditos das fotografias e dos filmes estão em `credits.html`.
 
 Para ver localmente, na raiz deste repositório:
 
