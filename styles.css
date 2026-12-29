@@ -480,6 +480,16 @@ a { color: inherit; }
   font-weight: 400;
 }
 
+.mercearia {
+  background: #f6f0e6;
+  color: #1c1712;
+  box-shadow: inset 0 6px 0 #1f3a2e;
+}
+.mercearia strong {
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+}
+
 /* ===== CTA BAND ===== */
 .section-cta {
   padding: 1.5rem 0 4rem;
