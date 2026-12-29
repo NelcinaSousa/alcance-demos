@@ -62,13 +62,23 @@
     reveals.forEach(function (el) { el.classList.add("pre-reveal"); });
     var revealIo = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
+        if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
           entry.target.classList.add("is-in");
           revealIo.unobserve(entry.target);
         }
       });
     }, { threshold: 0.08, rootMargin: "0px 0px -4% 0px" });
     reveals.forEach(function (el) { revealIo.observe(el); });
+    function revealPassed() {
+      reveals.forEach(function (el) {
+        if (!el.classList.contains("is-in") && el.getBoundingClientRect().top < window.innerHeight) {
+          el.classList.add("is-in");
+          revealIo.unobserve(el);
+        }
+      });
+    }
+    window.addEventListener("scroll", revealPassed, { passive: true });
+    window.addEventListener("hashchange", revealPassed);
   } else {
     reveals.forEach(function (el) { el.classList.add("is-in"); });
   }
