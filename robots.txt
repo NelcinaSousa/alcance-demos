@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /alecrim-vrsa/
+
+Sitemap: https://alcancedigitalpt.com/sitemap.xml

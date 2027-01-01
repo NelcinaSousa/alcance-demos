@@ -865,6 +865,7 @@ body > footer:not(.site-footer) {
   .bento-card:nth-child(6) { grid-column: span 3; }
   .bento-featured { grid-column: span 3; }
   .process-list { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .process-list-four { grid-template-columns: repeat(2, 1fr); }
   .studies { grid-template-columns: 1fr 1fr; }
   .study-lead { grid-column: 1 / -1; grid-template-columns: 1.4fr 0.8fr; }
   .study-lead .study-stage { aspect-ratio: auto; min-height: 22rem; }
@@ -885,6 +886,7 @@ body > footer:not(.site-footer) {
   .header-cta { display: inline-flex; }
   .study-lead .study-meta { align-self: center; padding: 2rem; }
   .study-lead .study-meta strong { font-size: 2.4rem; }
+  .process-list-four { grid-template-columns: repeat(4, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {
